@@ -1,5 +1,6 @@
 package factory;
 
+// Concrete Product
 public class PlaneTicket implements Ticket{
 
     private String seat;
