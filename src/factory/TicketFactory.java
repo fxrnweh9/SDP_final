@@ -1,9 +1,9 @@
 package factory;
 
-// FACTORY PATTERN: Factory Class
+// Factory Class
 public class TicketFactory {
 
-    // FACTORY PATTERN: Factory Method that creates Concrete Products
+    //Factory Method that creates Concrete Products
     public static Ticket createTicket(String type, String details) {
         switch (type.toUpperCase()) {
             case "PLANE":
